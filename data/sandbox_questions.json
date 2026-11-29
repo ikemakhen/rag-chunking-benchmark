@@ -1,0 +1,12 @@
+[
+  {"id": "s01", "doc_id": "sandbox_01", "question": "What is a container in Docker?"},
+  {"id": "s02", "doc_id": "sandbox_01", "question": "Who developed Docker and when was it first released?"},
+  {"id": "s03", "doc_id": "sandbox_02", "question": "Who created Git and why?"},
+  {"id": "s04", "doc_id": "sandbox_02", "question": "What is a branch in Git?"},
+  {"id": "s05", "doc_id": "sandbox_03", "question": "What does Kubernetes do?"},
+  {"id": "s06", "doc_id": "sandbox_03", "question": "What is a pod in Kubernetes?"},
+  {"id": "s07", "doc_id": "sandbox_04", "question": "Who created the Python programming language?"},
+  {"id": "s08", "doc_id": "sandbox_04", "question": "Which programming paradigms does Python support?"},
+  {"id": "s09", "doc_id": "sandbox_05", "question": "Who started the Linux kernel?"},
+  {"id": "s10", "doc_id": "sandbox_05", "question": "What is a Linux distribution?"}
+]
