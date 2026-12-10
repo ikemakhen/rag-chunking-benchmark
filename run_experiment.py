@@ -12,9 +12,11 @@ from src.retrievers import RETRIEVERS
 from src.retrieval_log import append_log
 
 K = 10
-FULL = len(sys.argv) > 1 and sys.argv[1] == "full"
-SIZES = [128, 256, 512] if FULL else [256]
-OVERLAPS = [0.0, 0.1, 0.2] if FULL else [0.1]
+FULL = "full" in sys.argv
+USE_RERANK = "rerank" in sys.argv          # the reranker is optional, off by default
+SIZES = [256, 512, 1024] if FULL else [512]
+OVERLAPS = [0.0, 0.2] if FULL else [0.0]
+
 LOG = "results/retrievals.jsonl"
 Path(LOG).unlink(missing_ok=True)
 
@@ -40,6 +42,8 @@ for cname, chunker in CHUNKERS.items():
                   f"embedding {ctx['embed_time']:.1f}s")
 
             for rname, retriever in RETRIEVERS.items():
+                if rname == "hybrid_rerank" and not USE_RERANK:
+                    continue
                 retriever(ctx, questions[0]["question"], 3)   # warm-up, not timed
                 times = []
                 for q in questions:
