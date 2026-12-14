@@ -1,0 +1,22 @@
+[
+  {
+    "id": "g01",
+    "question": "Which version control system do most software developers use?",
+    "type": "paraphrase",
+    "split": "dev",
+    "passages": [
+      {"doc_id": "sandbox_02",
+       "quote": "Today, Git is the version control system most commonly used by software developers."}
+    ]
+  },
+  {
+    "id": "g02",
+    "question": "What does Docker automate?",
+    "type": "keyword",
+    "split": "dev",
+    "passages": [
+      {"doc_id": "sandbox_01",
+       "quote": "Docker automates the deployment of applications within lightweight containers"}
+    ]
+  }
+]
